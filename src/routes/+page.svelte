@@ -86,7 +86,6 @@
 <main>
 	<h1>Find a VPN server</h1>
 	<p>Choose a server, download its profile, then import it into OpenVPN and connect.</p>
-	<p>Already have an Umavpn JP subscription URL? <a class="setup-link" href="/umavpn-jp">Set up sing-box</a>.</p>
 
 	<aside class="vpngate-notice" aria-label="About VPN Gate">
 		<p>
@@ -194,11 +193,6 @@
 		align-items: center;
 		gap: 0.5rem;
 		margin-block: 0.75rem;
-	}
-
-	.setup-link {
-		color: inherit;
-		text-underline-offset: 0.15em;
 	}
 
 	.filter-summary {

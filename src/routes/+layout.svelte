@@ -49,7 +49,6 @@
 </script>
 
 <svelte:head>
-	<title>Nasu VPN Checker</title>
 	<link rel="stylesheet" href="/smui.css?v={themeVersion}" media="(prefers-color-scheme: light)" />
 	<link rel="stylesheet" href="/smui-dark.css?v={themeVersion}" media="(prefers-color-scheme: dark)" />
 </svelte:head>
@@ -108,13 +107,6 @@
 					>
 						<Icon class="material-icons">bar_chart</Icon>
 						<Text>Statistics</Text>
-					</Item>
-					<Item
-						href="/umavpn-jp"
-						on:click={() => (open = false)}
-					>
-						<Icon class="material-icons" aria-hidden="true">description</Icon>
-						<Text>Umavpn JP setup</Text>
 					</Item>
 				</List>
 			</DrawerContent>
