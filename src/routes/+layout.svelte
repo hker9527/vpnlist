@@ -108,6 +108,13 @@
 						<Icon class="material-icons">bar_chart</Icon>
 						<Text>Statistics</Text>
 					</Item>
+					<Item
+						href="/umavpn-jp"
+						on:click={() => (open = false)}
+					>
+						<Icon class="material-icons" aria-hidden="true">description</Icon>
+						<Text>Umavpn JP setup</Text>
+					</Item>
 				</List>
 			</DrawerContent>
 		</Drawer>
