@@ -49,6 +49,7 @@
 </script>
 
 <svelte:head>
+	<title>Nasu VPN Checker</title>
 	<link rel="stylesheet" href="/smui.css?v={themeVersion}" media="(prefers-color-scheme: light)" />
 	<link rel="stylesheet" href="/smui-dark.css?v={themeVersion}" media="(prefers-color-scheme: dark)" />
 </svelte:head>
